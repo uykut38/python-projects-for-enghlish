@@ -1,0 +1,572 @@
+# LESSON 1: INTRODUCTION TO PYTHON
+
+## 1. What is Python?
+
+Python is a programming language used to give instructions to a computer.
+
+Simply:
+
+Python = A programming language that allows us to tell a computer what to do.
+
+With Python, we can:
+
+* Perform calculations.
+* Analyze data.
+* Process data.
+* Write programs.
+* Work with Data Science.
+* Work with Statistics.
+* Develop Artificial Intelligence applications.
+* Develop Machine Learning applications.
+
+## 2. Why is Python Important?
+
+Python is used in many different fields.
+
+Main areas of use:
+
+1. Data Science
+2. Statistics
+3. Artificial Intelligence
+4. Machine Learning
+5. Web Development
+6. Automation
+7. Data Analysis
+
+If you are learning Statistics, Python is very useful for you.
+
+For example:
+
+Instead of calculating the Mean of 1,000 numbers one by one, we can use Python to calculate it quickly.
+
+## 3. Your First Python Program
+
+In Python, we use the `print()` function to display something on the screen.
+
+```python
+print("Hello World")
+```
+
+Output:
+
+```text
+Hello World
+```
+
+Here:
+
+`print()` = Used to display something on the screen.
+
+`"Hello World"` = The text that will be displayed on the screen.
+
+## 4. Displaying Your Name
+
+```python
+print("My name is Marjan")
+```
+
+Output:
+
+```text
+My name is Marjan
+```
+
+We can also display multiple lines:
+
+```python
+print("I am learning Python")
+print("Python is easy")
+print("I love Statistics")
+```
+
+Output:
+
+```text
+I am learning Python
+Python is easy
+I love Statistics
+```
+
+## 5. Python Can Be Used Like a Calculator
+
+We can perform basic mathematical operations using Python.
+
+### Addition
+
+```python
+print(5 + 3)
+```
+
+Output:
+
+```text
+8
+```
+
+### Subtraction
+
+```python
+print(10 - 4)
+```
+
+Output:
+
+```text
+6
+```
+
+### Multiplication
+
+The `*` symbol is used for multiplication in Python.
+
+```python
+print(5 * 4)
+```
+
+Output:
+
+```text
+20
+```
+
+### Division
+
+The `/` symbol is used for division in Python.
+
+```python
+print(20 / 5)
+```
+
+Output:
+
+```text
+4.0
+```
+
+## 6. Basic Mathematical Operators in Python
+
+```text
++     Addition
+-     Subtraction
+*     Multiplication
+/     Division
+**    Exponentiation
+%     Remainder
+```
+
+Example:
+
+```python
+print(2 + 3)
+print(10 - 5)
+print(4 * 3)
+print(20 / 4)
+print(2 ** 3)
+print(10 % 3)
+```
+
+Output:
+
+```text
+5
+5
+12
+5.0
+8
+1
+```
+
+## 7. What is a Variable?
+
+One of the most important concepts in Python is a `Variable`.
+
+Simply:
+
+Variable = A name used to store a value.
+
+For example:
+
+```python
+age = 35
+```
+
+Here:
+
+```text
+age = Name of the variable
+35  = Stored value
+```
+
+We can then display this value:
+
+```python
+print(age)
+```
+
+Output:
+
+```text
+35
+```
+
+## 8. Using Multiple Variables
+
+We can create multiple variables:
+
+```python
+name = "Marjan"
+age = 35
+height = 158
+```
+
+Then we can display them:
+
+```python
+print(name)
+print(age)
+print(height)
+```
+
+Output:
+
+```text
+Marjan
+35
+158
+```
+
+## 9. Calculations with Variables
+
+We can perform mathematical operations using variables.
+
+For example:
+
+```python
+age = 35
+next_year = age + 1
+
+print(next_year)
+```
+
+Output:
+
+```text
+36
+```
+
+Because:
+
+```text
+age = 35
+
+35 + 1 = 36
+```
+
+## 10. Data Types in Python
+
+In Python, every value has a `Data Type`.
+
+At the beginning, it is enough to learn these four basic data types:
+
+```text
+int       Integer number
+float     Decimal number
+str       Text
+bool      True or False
+```
+
+### int
+
+Whole numbers are called `int`.
+
+```python
+age = 35
+```
+
+`35` is an `int` value.
+
+### float
+
+Decimal numbers are called `float`.
+
+```python
+height = 158.5
+```
+
+`158.5` is a `float` value.
+
+### str
+
+Text is called `str`.
+
+```python
+name = "Marjan"
+```
+
+`"Marjan"` is a `str` value.
+
+### bool
+
+`True` or `False` values are called `bool`.
+
+```python
+is_student = True
+```
+
+Here, `True` is a `bool` value.
+
+## 11. Checking the Data Type in Python
+
+We can use the `type()` function to find the data type of a variable.
+
+For example:
+
+```python
+age = 35
+
+print(type(age))
+```
+
+Output:
+
+```text
+<class 'int'>
+```
+
+Another example:
+
+```python
+height = 158.5
+
+print(type(height))
+```
+
+Output:
+
+```text
+<class 'float'>
+```
+
+## 12. Two Important Basic Concepts in Python
+
+For Python beginners, it is very important to understand these two concepts:
+
+```python
+print()
+```
+
+and:
+
+```text
+Variable
+```
+
+For example:
+
+```python
+name = "Marjan"
+age = 35
+
+print(name)
+print(age)
+```
+
+The meaning of this program is:
+
+```text
+Store the value "Marjan" in the name variable.
+
+Store the value 35 in the age variable.
+
+Then display the value of name on the screen.
+
+Finally, display the value of age on the screen.
+```
+
+## 13. A Small Python Program
+
+You can write and run the following program in VS Code:
+
+```python
+name = "Marjan"
+age = 35
+height = 158
+
+print("Name:", name)
+print("Age:", age)
+print("Height:", height)
+```
+
+Output:
+
+```text
+Name: Marjan
+Age: 35
+Height: 158
+```
+
+## 14. What Did We Learn in This Lesson?
+
+```text
+Python
+    |
+    +-- A programming language used to give instructions to a computer
+
+
+print()
+    |
+    +-- Displays information on the screen
+
+
+Variable
+    |
+    +-- Stores a value
+
+
+int
+    |
+    +-- Integer number
+
+
+float
+    |
+    +-- Decimal number
+
+
+str
+    |
+    +-- Text
+
+
+bool
+    |
+    +-- True or False
+
+
+type()
+    |
+    +-- Shows the data type of a value
+```
+
+## 15. Most Important Examples
+
+Try to understand the following codes well:
+
+```python
+print("Hello")
+```
+
+```python
+age = 35
+```
+
+```python
+print(age)
+```
+
+```python
+type(age)
+```
+
+## 16. Small Exercises
+
+Try to write and run the following exercises yourself.
+
+### Exercise 1
+
+Display your name on the screen.
+
+```python
+print("Your Name")
+```
+
+### Exercise 2
+
+Store your age in a variable.
+
+```python
+age = 35
+```
+
+Then display it:
+
+```python
+print(age)
+```
+
+### Exercise 3
+
+Add two numbers.
+
+```python
+a = 10
+b = 20
+
+print(a + b)
+```
+
+Output:
+
+```text
+30
+```
+
+### Exercise 4
+
+Store your name, age, and height using variables and display them on the screen.
+
+```python
+name = "Your Name"
+age = 35
+height = 158
+
+print(name)
+print(age)
+print(height)
+```
+
+# SHORT SUMMARY OF THE LESSON
+
+```text
+Python
+= Programming language
+
+print()
+= Displays information or results on the screen
+
+Variable
+= Stores a value
+
+int
+= Integer number
+
+float
+= Decimal number
+
+str
+= Text
+
+bool
+= True or False
+
+type()
+= Shows the data type of a value
+```
+
+## IMPORTANT NOTE
+
+When learning Python, simply reading the code is not enough.
+
+You should write the code yourself in VS Code, run it, and observe the result.
+
+For example:
+
+```python
+name = "Marjan"
+age = 35
+
+print(name)
+print(age)
+```
+
+By writing and practicing small examples like this, you can learn Python step by step.
